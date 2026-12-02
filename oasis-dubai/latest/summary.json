@@ -12,9 +12,9 @@
   "failedMinor": 0,
   "passRate": "0.00",
   "durationFormatted": "0m 0s",
-  "timestamp": "2026-12-01T04:21:30.647Z",
+  "timestamp": "2026-12-02T04:21:58.106Z",
   "reportUrl": "https://dgtlbureau.github.io/qa-dashboard/oasis-dubai/latest/",
-  "actionsUrl": "https://github.com/DgtlBureau/oasis-front-dubai/actions/runs/46574825754",
+  "actionsUrl": "https://github.com/DgtlBureau/oasis-front-dubai/actions/runs/46808882211",
   "failedTests": [],
   "prevFailed": 0,
   "deltaFailed": 0
