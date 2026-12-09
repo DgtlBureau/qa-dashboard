@@ -11,10 +11,10 @@
   "failedMajor": 0,
   "failedMinor": 1,
   "passRate": "0.00",
-  "durationFormatted": "1m 3s",
-  "timestamp": "2026-12-08T03:36:57.063Z",
+  "durationFormatted": "1m 5s",
+  "timestamp": "2026-12-09T03:43:58.360Z",
   "reportUrl": "https://dgtlbureau.github.io/qa-dashboard/oasis-russia/latest/",
-  "actionsUrl": "https://github.com/DgtlBureau/oasis-front/actions/runs/47979555821",
+  "actionsUrl": "https://github.com/DgtlBureau/oasis-front/actions/runs/48222314564",
   "failedTests": [
     {
       "name": "authenticate as admin",
